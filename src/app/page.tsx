@@ -7,6 +7,7 @@ import DotPattern from '@/components/ui/dot-pattern'
 import ShimmerButton from '@/components/ui/shimmer-button'
 import { cn } from '@/lib/utils'
 import { BestProjects } from '@/components/best-projects'
+import { OpenSource } from '@/components/open-source'
 
 export type IconProps = React.HTMLAttributes<SVGElement>
 
@@ -59,6 +60,10 @@ export default function Home() {
       <Main className='mt-8'>
         <p className='text-zinc-400 mb-4'>My best projects</p>
         <BestProjects />
+      </Main>
+      <Main className='mt-8 h-auto'>
+        <p className='text-zinc-400 mb-4'>Open source · AI agents &amp; React Native</p>
+        <OpenSource />
       </Main>
     </>
   )
