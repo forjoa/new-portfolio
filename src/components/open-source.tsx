@@ -16,6 +16,20 @@ const repos = [
     tags: ['RAG', 'Evals', 'TypeScript'],
   },
   {
+    name: 'agent-tools',
+    repo: 'agent-tools',
+    description:
+      'Define agent tools once with zod: JSON Schema for the API plus a parallel executor with timeouts and readable errors.',
+    tags: ['Tool use', 'zod'],
+  },
+  {
+    name: 'rn-offline-queue',
+    repo: 'rn-offline-queue',
+    description:
+      'Persistent offline queue for React Native: survives restarts, backoff on reconnect, idempotency keys.',
+    tags: ['React Native', 'Offline-first'],
+  },
+  {
     name: 'mcp-notes',
     repo: 'mcp-notes',
     description:
@@ -56,6 +70,13 @@ const repos = [
     description:
       'Fit chat histories into a token budget without breaking tool_use / tool_result pairs.',
     tags: ['Context window', 'AI agents'],
+  },
+  {
+    name: 'stream-lines',
+    repo: 'stream-lines',
+    description:
+      'NDJSON and Server-Sent Events parsing for fetch streams in Node, browsers and React Native.',
+    tags: ['Streaming', 'React Native'],
   },
   {
     name: 'use-streaming-text',
