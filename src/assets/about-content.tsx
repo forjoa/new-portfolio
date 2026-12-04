@@ -62,7 +62,7 @@ export const aboutContent = [
     {
         id: 11,
         title: "Automation & Data Products",
-        description: "I enjoy removing manual work. Spendly captures financial transactions and processes them automatically (Next.js, Neon PostgreSQL, Drizzle, Better Auth); I also built a dashboard to manage n8n workflows, and DataForge, an open source playground to solve data challenges on real HuggingFace and Kaggle datasets right in the browser. Lately I build AI agents end to end: Pocket Agent (a React Native app driving a Claude tool-calling agent), Grounded (hybrid RAG with evals in CI) and a set of small open source libraries for production LLM apps: evals, resilience, prompt-injection defenses, structured output and MCP servers.",
+        description: "I enjoy removing manual work. Spendly captures financial transactions and processes them automatically (Next.js, Neon PostgreSQL, Drizzle, Better Auth); I also built a dashboard to manage n8n workflows, and DataForge, an open source playground where pandas code runs in the browser (Pyodide) against real Hugging Face datasets and every task is graded automatically. Lately I build AI agents end to end: Pocket Agent (a React Native app driving a Claude tool-calling agent), Grounded (hybrid RAG with evals in CI) and a set of small open source libraries for production LLM apps: evals, resilience, prompt-injection defenses, structured output and MCP servers.",
         category: "professional"
     }
 ]
