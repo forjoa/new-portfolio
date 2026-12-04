@@ -51,7 +51,7 @@ const features = [
   {
     name: 'DataForge',
     description:
-      'Solve pandas challenges on real datasets: Python runs in your browser (Pyodide) and every task is graded automatically.',
+      'Solve pandas and SQL challenges on real datasets: the code runs in your browser (Pyodide + SQLite) and every task is graded automatically.',
     href: 'https://dataforge-beta.vercel.app',
     cta: 'Open live demo',
     background: (
