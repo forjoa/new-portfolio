@@ -7,7 +7,7 @@ const features = [
     description:
       'LLM-powered customer service chatbots for a clinic and a restaurant, grounded on business data.',
     href: 'https://chatbots-lemon.vercel.app',
-    cta: 'Learn more',
+    cta: 'Open live demo',
     background: (
       <Safari
         className='mx-auto mt-auto w-[86%] h-full'
@@ -21,7 +21,7 @@ const features = [
     description:
       'FastAPI pipeline that OCRs PDFs, classifies them, extracts structured fields and enables semantic search with pgvector.',
     href: 'https://intelligent-document-processing-eosin.vercel.app',
-    cta: 'Learn more',
+    cta: 'Open live demo',
     background: (
       <Safari
         className='mx-4 mt-4 w-[86%] h-full'
@@ -35,7 +35,7 @@ const features = [
     description:
       'MCP server that lets AI assistants search, compare and analyse Groupon Spain deals.',
     href: 'https://github.com/forjoa/mcp-groupon-deals',
-    cta: 'Learn more',
+    cta: 'View source code',
     background: <div className='opacity-60' />,
     className: 'lg:col-start-1 lg:col-end-2 lg:row-start-3 lg:row-end-4',
   },
@@ -44,7 +44,7 @@ const features = [
     description:
       'SaaS that captures financial transactions and processes them automatically.',
     href: 'https://github.com/forjoa/spendly',
-    cta: 'Learn more',
+    cta: 'View source code',
     background: <div className='opacity-60' />,
     className: 'lg:col-start-3 lg:col-end-3 lg:row-start-1 lg:row-end-2',
   },
@@ -53,7 +53,7 @@ const features = [
     description:
       'Open source playground to solve data challenges on real datasets, right in the browser.',
     href: 'https://dataforge-beta.vercel.app',
-    cta: 'Learn more',
+    cta: 'Open live demo',
     background: (
       <Safari
         className='mx-4 mt-4 w-[86%] h-full'

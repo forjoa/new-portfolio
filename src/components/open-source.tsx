@@ -156,7 +156,7 @@ export function OpenSource() {
                 href={r.demo}
                 target='_blank'
                 rel='noreferrer'
-                className='text-emerald-600 hover:text-emerald-500 dark:text-emerald-400'
+                className='text-emerald-700 hover:text-emerald-600 dark:text-emerald-400 dark:hover:text-emerald-300'
               >
                 Live demo ↗
               </a>

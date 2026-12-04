@@ -30,7 +30,7 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased ${geistSans.className}`}
       >
-        <a href='https://github.com/forjoa' target='blank' className='fixed md:right-10 md:bottom-10 right-4 bottom-4 z-50 w-12 h-12 shadow-lg rounded-full bg-white'>
+        <a href='https://github.com/forjoa' target='_blank' rel='noopener noreferrer' aria-label='GitHub profile' className='fixed md:right-10 md:bottom-10 right-4 bottom-4 z-50 w-12 h-12 shadow-lg rounded-full bg-white'>
           <Icons.github className='' />
         </a>
         <nav className='relative flex justify-between items-center rounded border border-zinc-200 shadow-sm p-4 my-6 mx-auto md:max-w-[800px] w-[90%] backdrop-blur z-10'>
@@ -57,7 +57,7 @@ export default function RootLayout({
         <footer className='md:max-w-[800px] w-[80%] mx-auto mt-8 border-t border-x border-zinc-200 rounded-t p-4'>
           <p>
             Made with ❤️ by{' '}
-            <a className='underline' href='https://github.com/forjoa' target='blank'>
+            <a className='underline' href='https://github.com/forjoa' target='_blank' rel='noopener noreferrer'>
               forjoa
             </a>
           </p>

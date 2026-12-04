@@ -55,7 +55,7 @@ const BentoCard = ({
       <h3 className='text-xl font-semibold text-neutral-700 dark:text-neutral-300'>
         {name}
       </h3>
-      <p className='max-w-lg text-neutral-400'>{description}</p>
+      <p className='max-w-lg text-neutral-600 dark:text-neutral-400'>{description}</p>
     </div>
 
     <div
@@ -64,7 +64,7 @@ const BentoCard = ({
       )}
     >
       <Button variant='ghost' asChild size='sm' className='pointer-events-auto'>
-        <a href={href}>
+        <a href={href} aria-label={`${cta}: ${name}`}>
           {cta}
           <ArrowRightIcon className='ml-2 h-4 w-4' />
         </a>

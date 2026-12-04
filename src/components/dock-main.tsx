@@ -27,7 +27,7 @@ const DATA = {
       },
       email: {
         name: 'Send Email',
-        url: 'joaquin_trujillo@icloud.com',
+        url: 'mailto:joaquin_trujillo@icloud.com',
         icon: Icons.email,
       },
     },
@@ -38,10 +38,10 @@ export function DockMain() {
   return (
     <div className='relative flex md:h-[500px] h-[300px] w-full flex-col items-center justify-center overflow-hidden '>
       <Meteors number={30} />
-      <span className='pointer-events-none whitespace-pre-wrap bg-gradient-to-b from-black to-gray-300/80 bg-clip-text text-center md:text-8xl text-3xl font-semibold leading-none text-transparent dark:from-white dark:to-slate-900/10'>
+      <h1 className='pointer-events-none whitespace-pre-wrap bg-gradient-to-b from-black to-gray-300/80 bg-clip-text text-center md:text-8xl text-3xl font-semibold leading-none text-transparent dark:from-white dark:to-slate-900/10'>
         AI Engineer
-      </span>
-      <span className='mt-6 text-zinc-400 text-center'>
+      </h1>
+      <span className='mt-6 text-zinc-600 dark:text-zinc-400 text-center'>
         Building AI products that solve real problems
       </span>
       <div className='relative'>
@@ -55,7 +55,8 @@ export function DockMain() {
                   buttonVariants({ variant: 'ghost', size: 'icon' }),
                   'size-12 rounded-full'
                 )}
-                target='blank'
+                target='_blank'
+                rel='noopener noreferrer'
               >
                 <social.icon className='size-6' />
               </Link>

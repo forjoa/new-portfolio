@@ -58,11 +58,11 @@ export default function Home() {
         />
       </Main>
       <Main className='mt-8'>
-        <p className='text-zinc-400 mb-4'>My best projects</p>
+        <h2 className='text-base font-normal text-zinc-600 dark:text-zinc-400 mb-4'>My best projects</h2>
         <BestProjects />
       </Main>
       <Main className='mt-8 h-auto'>
-        <p className='text-zinc-400 mb-4'>Open source · AI agents &amp; React Native</p>
+        <h2 className='text-base font-normal text-zinc-600 dark:text-zinc-400 mb-4'>Open source · AI agents &amp; React Native</h2>
         <OpenSource />
       </Main>
     </>
